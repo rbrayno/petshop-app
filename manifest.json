@@ -1,0 +1,23 @@
+{
+  "name": "PetShop Pro Dashboard",
+  "short_name": "PetShop",
+  "description": "Premium Inventory and Sales Management for Pet Shops",
+  "start_url": "cat.html",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#0d9488",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "logo.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
